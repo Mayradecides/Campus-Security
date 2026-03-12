@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Dashboard - Campus Security</title>
+    <meta name="description" content="Dashboard for campus security personnel to monitor incoming alerts.">
+    <!-- Link to our external CSS file for styling -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Top Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-brand">Campus Security</div>
+        <div class="nav-links">
+            <a href="index.html">Student Portal</a>
+            <a href="dashboard.html" class="active">Security Dashboard</a>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="container">
+        <!-- Dashboard Header with Title and Action Button -->
+        <div class="dashboard-header">
+            <h1>Campus Security Dashboard</h1>
+            <button id="clear-alerts-btn" class="secondary-button">Clear Alerts</button>
+        </div>
+
+        <!-- Container where JavaScript will dynamically inject incoming alerts -->
+        <div id="alerts-container" class="alerts-grid">
+            <!-- Alert cards will be populated here -->
+        </div>
+
+        <!-- Dashboard Header for Recordings -->
+        <div class="dashboard-header" style="margin-top: 3rem;">
+            <h2>Campus Recordings Board</h2>
+            <button id="clear-recordings-btn" class="secondary-button">Clear Recordings</button>
+        </div>
+
+        <!-- Container where JavaScript will dynamically inject recorded audios -->
+        <div id="recordings-container" class="alerts-grid">
+            <!-- Recording cards will be populated here -->
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Campus Security Demo. For simulated educational use only.</p>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Contact Support</a>
+        </div>
+    </footer>
+
+    <!-- Link to our external JavaScript file for logic -->
+    <script src="script.js"></script>
+</body>
+
+</html>
